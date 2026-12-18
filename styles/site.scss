@@ -112,11 +112,8 @@ main p,
 main li { max-width: 34em; }
 
 // Icons by link type
-.links a[href$=".pdf"]::before,
-.page-teaching main li a[href$=".pdf"]::before { @include icon("\f63e"); }
-.links a[href*="github.com"]::before,
-.page-teaching main li a[href*="github.com"]::before,
-.page-code main li > a:first-child::before { @include icon("\f3ed"); }
+.links a[href$=".pdf"]::before { @include icon("\f63e"); }
+.links a[href*="github.com"]::before { @include icon("\f3ed"); }
 .links a[href*="linkedin.com"]::before { @include icon("\f472"); }
 
 // ---------- Home ----------
@@ -227,18 +224,21 @@ details > p {
   padding-left: 0;
 }
 .page-teaching main li {
-  color: var(--graphite);
+  color: var(--ink);
   margin: 0.3rem 0;
+  max-width: none;
 }
 .page-teaching main li strong {
   color: var(--ink);
   font-weight: 500;
 }
 .page-teaching main li a {
+  color: var(--accent);
   font-size: 0.92rem;
   margin-left: 0.7rem;
   white-space: nowrap;
 }
+.page-teaching main li a:hover { color: var(--ink); }
 .page-teaching main li ul { margin: 0.2rem 0 0.6rem; }
 .page-teaching main li li {
   font-size: 0.95rem;
@@ -249,7 +249,6 @@ details > p {
   margin-left: 0.15rem;
   margin-right: 0.55rem;
 }
-.page-teaching main li li a[href$=".pdf"]::before { content: none; }
 
 // ---------- Code ----------
 .page-code main ul {
@@ -257,14 +256,12 @@ details > p {
   padding-left: 0;
 }
 .page-code main li {
-  color: var(--graphite);
-  margin: 0 0 1rem;
-}
-.page-code main li > a:first-child {
-  font-size: 1.1rem;
-  font-weight: 500;
   color: var(--ink);
+  margin: 0 0 0.6rem;
+  max-width: none;
 }
+.page-code main li a { color: var(--accent); }
+.page-code main li a:hover { color: var(--ink); }
 
 // ---------- Footer (all pages except home) ----------
 .nav-footer {
