@@ -13,7 +13,7 @@ Source for <https://wleejin.github.io>. The site is built with [Quarto](https://
 | Add a PDF | Open `files/`, then **Add file → Upload files**. Link it as `/files/name.pdf` |
 | Update the CV | Upload a new `files/wlee_cv.pdf` with the same name |
 | Change the menu or footer | `_quarto.yml` |
-| Change colors or fonts | `styles/light.scss`, `styles/dark.scss`, `styles/site.scss` |
+| Change colors or fonts | `styles/light.scss`, `styles/site.scss` |
 
 ## Checking a change
 

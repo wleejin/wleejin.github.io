@@ -23,7 +23,7 @@ website:
   navbar:
     title: "Wonjin Lee"
     collapse-below: md
-    right:
+    left:                 # menu sits right after your name
       - text: Research
         href: research/index.qmd
       - text: Teaching
@@ -44,10 +44,7 @@ format:
   html:
     grid:
       body-width: 760px     # page width; text lines stay near 70 characters
-    theme:
-      light: [default, styles/light.scss, styles/site.scss]
-      dark: [default, styles/dark.scss, styles/site.scss]
-    respect-user-color-scheme: true
+    theme: [default, styles/light.scss, styles/site.scss]   # light only, no dark mode
     css:
       - styles/fonts.css
       - styles/layout.css
