@@ -55,8 +55,18 @@ summary:focus-visible {
 // ---------- Navbar ----------
 .navbar {
   font-family: var(--serif);
-  border-bottom: 1px solid var(--hairline);
+  border-bottom: none;
   box-shadow: none;
+}
+.navbar::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: calc(100% - 3rem);
+  max-width: $column;
+  transform: translateX(-50%);
+  border-bottom: 1px solid var(--hairline);
 }
 .navbar > .container-fluid {
   max-width: calc(#{$column} + 2rem);
@@ -124,26 +134,30 @@ main li { max-width: 30em; }
   align-items: start;
   margin-top: 1.6rem;
 }
-.page-home .home > p:first-child { margin: 0; }
-.page-home .home img {
+.page-home .home-side { text-align: center; }
+.page-home .home-side > p:first-child { margin: 0 0 0.9rem; }
+.page-home .home-side img {
   width: 10rem;
   height: 10rem;
   object-fit: cover;
-  border-radius: 2px;
+  border-radius: 50%;
 }
-.page-home .home h1 {
-  font-size: 2.15rem;
+.page-home .home-side h1 {
+  font-size: 1.6rem;
   font-weight: 500;
   letter-spacing: -0.01em;
-  line-height: 1.1;
-  margin: -0.2rem 0 0.5rem;
+  line-height: 1.15;
+  margin: 0 0 0.35rem;
 }
 .page-home .links p {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem 1.4rem;
-  margin: 0 0 1.4rem;
+  justify-content: center;
+  gap: 0.2rem 1rem;
+  margin: 0;
+  font-size: 0.95rem;
 }
+.page-home .home-text > p:first-child { margin-top: 0; }
 .page-home footer.footer { display: none; }
 
 // ---------- Research ----------
@@ -273,7 +287,6 @@ footer.footer .nav-footer-right .nav-item:last-child .nav-link { padding-right: 
 }
 @media (max-width: 640px) {
   .page-home .home { grid-template-columns: 1fr; }
-  .page-home .home > p:first-child { margin-bottom: 1.2rem; }
-  .page-home .home img { width: 7rem; height: 7rem; }
-  .page-home .home h1 { font-size: 2rem; }
+  .page-home .home-side { margin-bottom: 1.4rem; }
+  .page-home .home-side img { width: 8rem; height: 8rem; }
 }
