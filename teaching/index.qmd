@@ -4,24 +4,23 @@ body-classes: page-teaching
 ---
 
 <!--
-To add a course, copy a line and edit it:
-- **Course name**, Term [Syllabus](/files/your-syllabus.pdf)
+To add a course, copy a line and edit it (newest term first):
+- **Course name**, Term ([Syllabus](/files/your-syllabus.pdf))
 Upload PDFs to the files/ folder first.
 -->
 
 ## University of Washington Bothell School of Business
 
-- **Managerial Economics**, Winter 2027 [Syllabus](/files/2025_Spring_BBUS310_syllabus.pdf)
-- **Introduction to Macroeconomics**, Winter 2026 [Syllabus](/files/2025_Spring_BBUS310_syllabus.pdf)
-- **Managerial Economics**, Spring 2025 [Syllabus](/files/2025_Spring_BBUS310_syllabus.pdf)
+- **Managerial Economics**, Winter 2027 ([Syllabus](/files/2025_Spring_BBUS310_syllabus.pdf)), Spring 2025 ([Syllabus](/files/2025_Spring_BBUS310_syllabus.pdf))
+- **Introduction to Macroeconomics**, Winter 2026 ([Syllabus](/files/2025_Spring_BBUS310_syllabus.pdf))
 
 ## Southern Illinois University Edwardsville
 
-- **Principles of Macroeconomics**, Fall 2021 [Syllabus](/files/2021_Fall_ECON111_syllabus.pdf) [Evaluation](/files/2021_Fall_ECON111_course_eval_final.pdf)
+- **Principles of Macroeconomics**, Fall 2021 ([Syllabus](/files/2021_Fall_ECON111_syllabus.pdf), [Evaluation](/files/2021_Fall_ECON111_course_eval_final.pdf))
 
 ## Washington University in St. Louis
 
-- **Introduction to Macroeconomics**, Summer 2019 [Syllabus](https://acadinfo.wustl.edu/syllabus/syllabus/SU2019/L/L11/1021/21) [Evaluation](/files/2019_Summer_ECON1021_Course_Eval.pdf)
+- **Introduction to Macroeconomics**, Summer 2019 ([Syllabus](https://acadinfo.wustl.edu/syllabus/syllabus/SU2019/L/L11/1021/21), [Evaluation](/files/2019_Summer_ECON1021_Course_Eval.pdf))
 - **Applied Econometrics**, Fall 2020 (Teaching Assistant)
   - Python code: [Final project solution](https://github.com/wleejin/birthweight-smoking)
-  - Slides: [measurement error](/files/LN_measurement_error.pdf) [OVB](/files/LN_OVB.pdf) [IV](/files/LN2_IV.pdf) [SEM](/files/LN3_SEM.pdf) [logit/probit](/files/LN4_logit_probit.pdf) [multinomial logit/Tobit](/files/LN5_multinomial_logit_Tobit.pdf) [Poisson/selectivity](/files/LN6_Poisson_selectivity.pdf) [Heckit](/files/LN7_Heckit.pdf) [Panel](/files/LN8_Panel.pdf)
+  - Slides: [measurement error](/files/LN_measurement_error.pdf), [OVB](/files/LN_OVB.pdf), [IV](/files/LN2_IV.pdf), [SEM](/files/LN3_SEM.pdf), [logit/probit](/files/LN4_logit_probit.pdf), [multinomial logit/Tobit](/files/LN5_multinomial_logit_Tobit.pdf), [Poisson/selectivity](/files/LN6_Poisson_selectivity.pdf), [Heckit](/files/LN7_Heckit.pdf), [Panel](/files/LN8_Panel.pdf)

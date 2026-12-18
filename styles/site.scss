@@ -13,19 +13,6 @@ $line-height-base: 1.6;
 // Width of the text column (matches Quarto's body column)
 $column: 756px;
 
-// Small icon before a link (Bootstrap Icons font ships with Quarto)
-@mixin icon($glyph) {
-  content: $glyph;
-  font-family: "bootstrap-icons";
-  font-size: 0.85em;
-  font-style: normal;
-  font-weight: normal;
-  margin-right: 0.35em;
-  text-decoration: none;
-  display: inline-block;
-  color: var(--graphite);
-}
-
 :root { --serif: #{$font-family-serif}; }
 
 body {
@@ -38,13 +25,13 @@ body {
 
 // ---------- Links ----------
 a {
-  color: var(--ink);
+  color: var(--accent);
   text-decoration: underline;
   text-decoration-color: var(--accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
-a:hover { color: var(--accent); }
+a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 a:focus-visible,
 summary:focus-visible {
   outline: 2px solid var(--accent);
@@ -124,11 +111,6 @@ main h3 {
 main p,
 main li { max-width: 30em; }
 
-// Icons by link type
-.links a[href$=".pdf"]::before { @include icon("\f63e"); }
-.links a[href*="github.com"]::before { @include icon("\f3ed"); }
-.links a[href*="linkedin.com"]::before { @include icon("\f472"); }
-
 // ---------- Home ----------
 .page-home .home {
   display: grid;
@@ -187,28 +169,17 @@ details img {
 // Abstract toggle
 details > summary {
   display: inline-block;
-  position: relative;
-  padding-left: 1em;
   list-style: none;
   cursor: pointer;
   font-size: 0.95rem;
-  color: var(--ink);
+  color: var(--accent);
   text-decoration: underline;
   text-decoration-color: var(--accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.2em;
 }
+details > summary:hover { color: var(--ink); text-decoration-color: var(--ink); }
 details > summary::-webkit-details-marker { display: none; }
-details > summary::before {
-  @include icon("\f285");
-  position: absolute;
-  left: 0;
-  top: 0.4em;
-  margin: 0;
-  font-size: 0.65em;
-  transition: transform 0.15s ease;
-}
-details[open] > summary::before { transform: rotate(90deg); }
 details > p {
   clear: left;
   margin: 0;
@@ -216,9 +187,6 @@ details > p {
   border-left: 1px solid var(--hairline);
 }
 details > summary + p { margin-top: 0.9rem; padding-top: 0; }
-@media (prefers-reduced-motion: reduce) {
-  details > summary::before { transition: none; }
-}
 
 // ---------- Teaching ----------
 .page-teaching main ul {
@@ -234,23 +202,18 @@ details > summary + p { margin-top: 0.9rem; padding-top: 0; }
   color: var(--ink);
   font-weight: 500;
 }
-.page-teaching main li a {
-  color: var(--accent);
-  font-size: 0.92rem;
-  margin-left: 0.7rem;
-  white-space: nowrap;
+.page-teaching main li a { white-space: nowrap; }
+.page-teaching main li ul {
+  list-style: disc;
+  padding-left: 1.3rem;
+  margin: 0.2rem 0 0.6rem;
 }
-.page-teaching main li a:hover { color: var(--ink); }
-.page-teaching main li ul { margin: 0.2rem 0 0.6rem; }
 .page-teaching main li li {
   font-size: 0.95rem;
   margin: 0.15rem 0;
 }
-.page-teaching main li li a {
-  font-size: 1em;
-  margin-left: 0.15rem;
-  margin-right: 0.55rem;
-}
+.page-teaching main li li::marker { color: var(--graphite); }
+.page-teaching main li li a { white-space: normal; }
 
 // ---------- Code ----------
 .page-code main ul {
@@ -262,8 +225,6 @@ details > summary + p { margin-top: 0.9rem; padding-top: 0; }
   margin: 0 0 0.6rem;
   max-width: none;
 }
-.page-code main li a { color: var(--accent); }
-.page-code main li a:hover { color: var(--ink); }
 
 // ---------- Footer (all pages except home) ----------
 .nav-footer {
