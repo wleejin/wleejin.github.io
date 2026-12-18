@@ -1,0 +1,12 @@
+/* Menu bar width. Kept in plain CSS on purpose: in the SCSS theme, Bootstrap's
+   build copies any .container-fluid rule onto other selectors (including .navbar). */
+#quarto-header > nav.navbar {   /* Quarto adds 1em here, which squeezes the menu on tablets */
+  padding-left: 0;
+  padding-right: 0;
+}
+.navbar > .container-fluid {
+  max-width: calc(756px + 3rem);   /* page width 756px + 1.5rem on each side */
+  margin: 0 auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}

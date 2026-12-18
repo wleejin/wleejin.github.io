@@ -68,11 +68,14 @@ summary:focus-visible {
   transform: translateX(-50%);
   border-bottom: 1px solid var(--hairline);
 }
-.navbar > .container-fluid {
-  max-width: calc(#{$column} + 2rem);
-  margin: 0 auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
+// Menu container width lives in styles/layout.css (plain CSS, see note there)
+#quarto-content > main.content {
+  grid-column: screen-start / screen-end;
+  justify-self: center;
+  width: calc(100% - 3rem);
+  max-width: $column;
+  margin-left: auto;
+  margin-right: auto;
 }
 .navbar .navbar-brand { padding-left: 0; }
 .navbar .navbar-title {
@@ -267,6 +270,7 @@ details > summary + p { margin-top: 0.9rem; padding-top: 0; }
   font-family: var(--serif);
   font-size: 0.9rem;
   border-top: 1px solid var(--hairline);
+  width: calc(100% - 3rem);
   max-width: $column;
   margin: 0 auto;
   padding-left: 0;
@@ -279,12 +283,6 @@ footer.footer .nav-footer { padding-left: 0; padding-right: 0; }
 footer.footer .nav-footer-right .nav-item:last-child .nav-link { padding-right: 0; }
 
 // ---------- Small screens ----------
-@media (max-width: 860px) {
-  .nav-footer {
-    margin-left: 1rem;
-    margin-right: 1rem;
-  }
-}
 @media (max-width: 640px) {
   .page-home .home { grid-template-columns: 1fr; }
   .page-home .home-side { margin-bottom: 1.4rem; }

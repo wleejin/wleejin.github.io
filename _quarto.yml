@@ -48,7 +48,9 @@ format:
       light: [default, styles/light.scss, styles/site.scss]
       dark: [default, styles/dark.scss, styles/site.scss]
     respect-user-color-scheme: true
-    css: styles/fonts.css
+    css:
+      - styles/fonts.css
+      - styles/layout.css
     anchor-sections: false
     smooth-scroll: false
     link-external-icon: false
