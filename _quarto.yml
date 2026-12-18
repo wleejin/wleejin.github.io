@@ -42,6 +42,8 @@ website:
 
 format:
   html:
+    grid:
+      body-width: 760px     # page width; text lines stay near 70 characters
     theme:
       light: [default, styles/light.scss, styles/site.scss]
       dark: [default, styles/dark.scss, styles/site.scss]

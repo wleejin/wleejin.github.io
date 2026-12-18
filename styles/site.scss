@@ -11,7 +11,7 @@ $line-height-base: 1.6;
 /*-- scss:rules --*/
 
 // Width of the text column (matches Quarto's body column)
-$column: 796px;
+$column: 756px;
 
 // Small icon before a link (Bootstrap Icons font ships with Quarto)
 @mixin icon($glyph) {
@@ -109,7 +109,7 @@ main h3 {
 
 // Comfortable measure for running text
 main p,
-main li { max-width: 34em; }
+main li { max-width: 30em; }
 
 // Icons by link type
 .links a[href$=".pdf"]::before { @include icon("\f63e"); }
@@ -117,37 +117,32 @@ main li { max-width: 34em; }
 .links a[href*="linkedin.com"]::before { @include icon("\f472"); }
 
 // ---------- Home ----------
-.page-home .titlepage {
+.page-home .home {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: 10rem minmax(0, 1fr);
   column-gap: 2rem;
-  align-items: center;
-  margin: 1.5rem 0 2rem;
+  align-items: start;
+  margin-top: 1.6rem;
 }
-.page-home .titlepage > p:first-child {
-  grid-column: 2;
-  grid-row: 1;
-  margin: 0;
-}
-.page-home .titlepage > :not(p:first-child) { grid-column: 1; }
-.page-home .titlepage img {
-  width: 8rem;
-  height: 8rem;
+.page-home .home > p:first-child { margin: 0; }
+.page-home .home img {
+  width: 10rem;
+  height: 10rem;
   object-fit: cover;
   border-radius: 2px;
 }
-.page-home .titlepage h1 {
+.page-home .home h1 {
   font-size: 2.15rem;
   font-weight: 500;
   letter-spacing: -0.01em;
   line-height: 1.1;
-  margin: 0 0 0.5rem;
+  margin: -0.2rem 0 0.5rem;
 }
 .page-home .links p {
   display: flex;
   flex-wrap: wrap;
   gap: 0.3rem 1.4rem;
-  margin: 0;
+  margin: 0 0 1.4rem;
 }
 .page-home footer.footer { display: none; }
 
@@ -158,9 +153,6 @@ details img {
   display: block;
   width: 100%;
   max-width: 28rem;
-  border: 1px solid var(--hairline);
-  background: #fff;
-  padding: 3px;
 }
 .paper h3 {
   font-size: 1.3rem;
@@ -280,12 +272,8 @@ footer.footer .nav-footer-right .nav-item:last-child .nav-link { padding-right: 
   }
 }
 @media (max-width: 640px) {
-  .page-home .titlepage { grid-template-columns: 1fr; }
-  .page-home .titlepage > p:first-child {
-    grid-column: 1;
-    grid-row: auto;
-    margin-bottom: 1.2rem;
-  }
-  .page-home .titlepage img { width: 6.5rem; height: 6.5rem; }
-  .page-home .titlepage h1 { font-size: 2rem; }
+  .page-home .home { grid-template-columns: 1fr; }
+  .page-home .home > p:first-child { margin-bottom: 1.2rem; }
+  .page-home .home img { width: 7rem; height: 7rem; }
+  .page-home .home h1 { font-size: 2rem; }
 }
