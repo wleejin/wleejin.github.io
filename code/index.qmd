@@ -1,0 +1,26 @@
+---
+title: "Code"
+body-classes: page-code
+---
+
+<!--
+To add a project, copy an item. The backslash (\) at the end of the first line
+puts the description on its own line.
+-->
+
+## Econometrics
+
+- [Sant'Anna and Zhao (2020)](https://github.com/wleejin/DR_DiD)\
+  Doubly robust difference-in-differences estimators in Python
+- [Abrevaya (2006)](https://github.com/wleejin/birthweight-smoking)\
+  Fixed/random effects models in Python
+
+## Quantitative Macroeconomics
+
+- [Guerrieri and Lorenzoni (2017)](https://github.com/wleejin/credit-crunch)\
+  Endogenous grid method with Python's Numba (JIT compiler)
+
+## Survey of Income and Program Participation (SIPP)
+
+- [Python code for cleaning SIPP data](https://github.com/wleejin/SIPP-cleaning)\
+  [Census' SIPP data files](https://www.nber.org/research/data/survey-income-and-program-participation-sipp)

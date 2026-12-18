@@ -1,0 +1,27 @@
+/*-- scss:defaults --*/
+// Dark palette
+$paper:    #13181f;
+$ink:      #e6e9ee;
+$graphite: #9ba5b2;
+$hairline: #2b333e;
+$accent:   #f26d78;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $ink;
+$primary: $accent;
+$border-color: $hairline;
+$navbar-bg: $paper;
+$navbar-fg: $graphite;
+$navbar-hl: $ink;
+$footer-bg: $paper;
+$footer-fg: $graphite;
+
+/*-- scss:rules --*/
+:root {
+  --paper: #{$paper};
+  --ink: #{$ink};
+  --graphite: #{$graphite};
+  --hairline: #{$hairline};
+  --accent: #{$accent};
+}

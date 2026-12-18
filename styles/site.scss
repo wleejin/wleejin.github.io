@@ -1,0 +1,348 @@
+/*-- scss:defaults --*/
+$font-family-serif: "Newsreader", "Iowan Old Style", Charter, Georgia, serif;
+$font-family-sans-serif: "Public Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 500;
+$font-size-root: 18px;
+$line-height-base: 1.6;
+
+/*-- scss:rules --*/
+
+// Width of the text column (matches Quarto's body column)
+$column: 796px;
+
+// Signature rule: a hairline with one kink, after the regression-kink figure.
+$kink-svg: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 24' preserveAspectRatio='none'%3E%3Cpolyline points='0,21 228,5 600,12' fill='none' stroke='black' stroke-width='1.5' stroke-linejoin='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E";
+
+@mixin kink-rule {
+  content: "";
+  display: block;
+  height: 24px;
+  margin-top: 1.4rem;
+  background-color: var(--accent);
+  -webkit-mask: url("#{$kink-svg}") no-repeat 0 0 / 100% 100%;
+  mask: url("#{$kink-svg}") no-repeat 0 0 / 100% 100%;
+}
+
+// Small icon before a link (Bootstrap Icons font ships with Quarto)
+@mixin icon($glyph) {
+  content: $glyph;
+  font-family: "bootstrap-icons";
+  font-size: 0.9em;
+  font-style: normal;
+  font-weight: normal;
+  margin-right: 0.35em;
+  text-decoration: none;
+  display: inline-block;
+  color: var(--graphite);
+}
+
+:root {
+  --serif: #{$font-family-serif};
+  --sans: #{$font-family-sans-serif};
+}
+
+body {
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+// ---------- Links ----------
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+a:hover { color: var(--accent); }
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+// ---------- Navbar ----------
+.navbar {
+  font-family: var(--sans);
+  border-bottom: 1px solid var(--hairline);
+  box-shadow: none;
+}
+.navbar > .container-fluid {
+  max-width: calc(#{$column} + 2rem);
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+.navbar .navbar-brand { padding-left: 0; }
+.navbar .navbar-title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+.navbar .nav-link {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--graphite);
+  text-decoration: none;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active { color: var(--ink); }
+.navbar .nav-link.active {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.5em;
+}
+.quarto-color-scheme-toggle .bi { color: var(--graphite); }
+
+// ---------- Page titles and headings ----------
+#title-block-header { margin-bottom: 2.2rem; }
+#title-block-header::after { @include kink-rule; }
+.page-home #title-block-header { display: none; }
+h1.title {
+  font-size: 2.15rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  margin-bottom: 0;
+}
+main h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 2.6rem;
+  margin-bottom: 0.9rem;
+  border-bottom: none;
+}
+main h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+// Comfortable measure for running text
+main p,
+main li { max-width: 34em; }
+
+// Sans "apparatus": link rows, list metadata, toggles
+.links,
+.page-teaching main li a,
+.page-teaching main li li,
+.page-code main li,
+details > summary { font-family: var(--sans); }
+
+// Icons by link type
+.links a[href$=".pdf"]::before,
+.page-teaching main li a[href$=".pdf"]::before { @include icon("\f63e"); }
+.links a[href*="github.com"]::before,
+.page-teaching main li a[href*="github.com"]::before,
+.page-code main li > a:first-child::before { @include icon("\f3ed"); }
+.links a[href*="linkedin.com"]::before { @include icon("\f472"); }
+
+// ---------- Home ----------
+.page-home .titlepage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 2rem;
+  align-items: end;
+  margin: 1.5rem 0 2.4rem;
+}
+.page-home .titlepage::after {
+  @include kink-rule;
+  grid-column: 1 / -1;
+}
+.page-home .titlepage > p:first-child {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+}
+.page-home .titlepage > :not(p:first-child) { grid-column: 1; }
+.page-home .titlepage img {
+  width: 8.5rem;
+  height: 8.5rem;
+  object-fit: cover;
+  border-radius: 2px;
+}
+.page-home .titlepage h1 {
+  font-size: 3rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+  margin: 0 0 0.6rem;
+}
+.page-home .titlepage .affiliation p {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--graphite);
+  margin: 0;
+}
+.page-home .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+  margin-top: 1.8rem;
+  font-size: 0.9rem;
+}
+.page-home .links p { display: contents; }
+
+// ---------- Research ----------
+.paper {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  column-gap: 1.8rem;
+  margin: 0 0 2.6rem;
+}
+.paper > * { grid-column: 2; }
+.paper > p:first-child:has(img) {
+  grid-column: 1;
+  grid-row: 1 / span 4;
+  margin: 0.35rem 0 0;
+}
+.paper img {
+  width: 100%;
+  border: 1px solid var(--hairline);
+  background: #fff;
+  padding: 3px;
+}
+.paper h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.5rem;
+}
+.paper .links {
+  float: left;
+  margin: 0 1.4rem 0 0;
+  font-size: 0.85rem;
+}
+.paper .links p { margin: 0; }
+
+// Abstract toggle
+details > summary {
+  display: inline-block;
+  position: relative;
+  padding-left: 1.05em;
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+details > summary::-webkit-details-marker { display: none; }
+details > summary::before {
+  @include icon("\f285");
+  position: absolute;
+  left: 0;
+  top: 0.35em;
+  margin: 0;
+  font-size: 0.7em;
+  transition: transform 0.15s ease;
+}
+details[open] > summary::before { transform: rotate(90deg); }
+details > p {
+  clear: left;
+  margin: 0.9rem 0 0;
+  padding-left: 1rem;
+  border-left: 1px solid var(--hairline);
+  font-size: 0.97rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  details > summary::before { transition: none; }
+}
+
+// ---------- Teaching ----------
+.page-teaching main h3 {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--graphite);
+  margin: 1.6rem 0 0.5rem;
+}
+.page-teaching main ul {
+  list-style: none;
+  padding-left: 0;
+}
+.page-teaching main li {
+  color: var(--graphite);
+  margin: 0.3rem 0;
+}
+.page-teaching main li strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+.page-teaching main li a {
+  font-size: 0.8rem;
+  margin-left: 0.7rem;
+  white-space: nowrap;
+}
+.page-teaching main li ul { margin: 0.2rem 0 0.6rem; }
+.page-teaching main li li {
+  font-size: 0.82rem;
+  margin: 0.15rem 0;
+}
+.page-teaching main li li a {
+  font-size: 1em;
+  margin-left: 0.15rem;
+  margin-right: 0.55rem;
+}
+.page-teaching main li li a[href$=".pdf"]::before { content: none; }
+
+// ---------- Code ----------
+.page-code main ul {
+  list-style: none;
+  padding-left: 0;
+}
+.page-code main li {
+  color: var(--graphite);
+  font-size: 0.85rem;
+  margin: 0 0 1rem;
+}
+.page-code main li > a:first-child {
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+// ---------- Footer ----------
+.nav-footer {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  border-top: 1px solid var(--hairline);
+  max-width: $column;
+  margin: 0 auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+.nav-footer .nav-footer-left,
+.nav-footer .nav-footer-right { padding-left: 0; padding-right: 0; }
+.nav-footer a { color: var(--graphite); }
+
+// ---------- Small screens ----------
+@media (max-width: 860px) {
+  .nav-footer {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+}
+@media (max-width: 640px) {
+  .page-home .titlepage { grid-template-columns: 1fr; }
+  .page-home .titlepage > p:first-child {
+    grid-column: 1;
+    grid-row: auto;
+    margin-bottom: 1.2rem;
+  }
+  .page-home .titlepage img { width: 6.5rem; height: 6.5rem; }
+  .page-home .titlepage h1 { font-size: 2.4rem; }
+  .paper { grid-template-columns: 1fr; }
+  .paper > *,
+  .paper > p:first-child:has(img) { grid-column: 1; grid-row: auto; }
+  .paper > p:first-child:has(img) { max-width: 18rem; margin-bottom: 1rem; }
+}

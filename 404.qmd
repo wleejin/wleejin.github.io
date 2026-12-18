@@ -1,0 +1,8 @@
+---
+title: "Page not found"
+body-classes: page-404
+---
+
+There is no page at this address. Some older pages were removed when the site was redesigned.
+
+Go to the [home page](/), or see [Research](/research/), [Teaching](/teaching/), or [Code](/code/).

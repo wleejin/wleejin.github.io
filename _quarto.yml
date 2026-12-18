@@ -1,0 +1,56 @@
+# Site settings. Edit the text after the colons; keep the indentation.
+project:
+  type: website
+  render:
+    - "*.qmd"
+  resources:
+    - "files/**"          # every PDF in files/ is published at /files/...
+    - "images/**"
+    - "styles/fonts/**"
+    - "cv/index.html"     # wleejin.github.io/cv opens the CV PDF
+    - "apple-touch-icon.png"
+
+website:
+  title: "Wonjin Lee"
+  description: "Wonjin Lee is an Engineering Data Scientist at Boeing with a PhD in Economics from Washington University in St. Louis, working on macroeconomics, household finance, and entrepreneurship."
+  site-url: "https://wleejin.github.io"
+  favicon: favicon.svg
+  image: images/my-profile.jpg
+  open-graph: true
+  twitter-card: true
+  google-analytics: "G-TR9B7M88VK"
+  search: false
+  navbar:
+    title: "Wonjin Lee"
+    collapse-below: md
+    right:
+      - text: Research
+        href: research/index.qmd
+      - text: Teaching
+        href: teaching/index.qmd
+      - text: Code
+        href: code/index.qmd
+      - text: CV
+        href: files/wlee_cv.pdf
+  page-footer:
+    left: "© Wonjin Lee"
+    right:
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/wleejin
+      - text: GitHub
+        href: https://github.com/wleejin
+
+format:
+  html:
+    theme:
+      light: [default, styles/light.scss, styles/site.scss]
+      dark: [default, styles/dark.scss, styles/site.scss]
+    respect-user-color-scheme: true
+    css: styles/fonts.css
+    anchor-sections: false
+    smooth-scroll: false
+    link-external-icon: false
+    toc: false
+    include-in-header:
+      text: |
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
