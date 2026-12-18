@@ -152,20 +152,12 @@ main li { max-width: 34em; }
 .page-home footer.footer { display: none; }
 
 // ---------- Research ----------
-.paper {
-  display: grid;
-  grid-template-columns: 10.5rem minmax(0, 1fr);
-  column-gap: 1.8rem;
-  margin: 0 0 2.6rem;
-}
-.paper > * { grid-column: 2; }
-.paper > p:first-child:has(img) {
-  grid-column: 1;
-  grid-row: 1 / span 4;
-  margin: 0.35rem 0 0;
-}
-.paper img {
+.paper { margin: 0 0 2.4rem; }
+// Figure inside the abstract
+details img {
+  display: block;
   width: 100%;
+  max-width: 28rem;
   border: 1px solid var(--hairline);
   background: #fff;
   padding: 3px;
@@ -210,10 +202,11 @@ details > summary::before {
 details[open] > summary::before { transform: rotate(90deg); }
 details > p {
   clear: left;
-  margin: 0.9rem 0 0;
-  padding-left: 1rem;
+  margin: 0;
+  padding: 0.9rem 0 0 1rem;
   border-left: 1px solid var(--hairline);
 }
+details > summary + p { margin-top: 0.9rem; padding-top: 0; }
 @media (prefers-reduced-motion: reduce) {
   details > summary::before { transition: none; }
 }
@@ -295,8 +288,4 @@ footer.footer .nav-footer-right .nav-item:last-child .nav-link { padding-right: 
   }
   .page-home .titlepage img { width: 6.5rem; height: 6.5rem; }
   .page-home .titlepage h1 { font-size: 2rem; }
-  .paper { grid-template-columns: 1fr; }
-  .paper > *,
-  .paper > p:first-child:has(img) { grid-column: 1; grid-row: auto; }
-  .paper > p:first-child:has(img) { max-width: 18rem; margin-bottom: 1rem; }
 }

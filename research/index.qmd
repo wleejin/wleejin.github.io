@@ -6,15 +6,14 @@ lightbox: true
 
 <!--
 To add a paper, copy one of the blocks below (from ::: {.paper} to :::).
-- The image line is optional. Put images in /images and PDFs in /files.
+- A figure is optional: put its line just below <summary>Abstract</summary>.
+  Put images in /images and PDFs in /files.
 - Delete the "Paper" line if there is no PDF yet.
 -->
 
 ## Working Papers
 
 ::: {.paper}
-![](/images/rdplot_whether_biz_debt.jpg){fig-alt="Regression kink plot: rate of financing for a business against home equity distance"}
-
 ### Personal Bankruptcy, Entrepreneurial Financing, and the Economy
 
 ::: {.links}
@@ -23,6 +22,8 @@ To add a paper, copy one of the blocks below (from ::: {.paper} to :::).
 
 <details>
 <summary>Abstract</summary>
+
+![](/images/rdplot_whether_biz_debt.jpg){fig-alt="Regression kink plot: rate of financing for a business against home equity distance"}
 
 Entrepreneurship inherently carries risk. The majority of businesses are unincorporated, meaning the business debts become personal liabilities for the owner. Consequently, when such a business falters, the owner may be incentivized to file for personal bankruptcy. This paper studies the impact of wealth protection on entrepreneurial activities. Utilizing a regression kink design, I establish a first causal link between potential debt forgiveness and entrepreneurial activities. My findings indicate that more lenient debt relief policies motivate business owners to finance their enterprises. Specifically, an additional \$1,000 in potential debt forgiveness increases the probability of debt financing for their businesses by up to 0.2 percentage points (0.6 percent), and boosts business debt size by 0.3 percent. To investigate the mechanism behind this causal relationship, I introduce a quantitative general equilibrium model of household bankruptcy that integrates occupational choice. My results suggest that generous wealth protection can amplify U.S. entrepreneurial activities by reallocating capital towards more productive yet less wealthy entrepreneurs, enhancing productivity and economic output, and thus improving overall welfare. This effect is primarily driven by the insurance effect outweighing the interest effect: Even with higher borrowing costs, the financing rate and the size of debt increase in response to more generous debt relief.
 
