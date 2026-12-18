@@ -144,6 +144,18 @@ main li { max-width: 30em; }
 }
 .page-home .home-text > p:first-child { margin-top: 0; }
 .page-home footer.footer { display: none; }
+// Icons before the LinkedIn and GitHub links (Bootstrap Icons font ships with Quarto)
+.page-home .links a[href*="linkedin.com"]::before,
+.page-home .links a[href*="github.com"]::before {
+  font-family: "bootstrap-icons";
+  display: inline-block;   // keeps the underline off the icon
+  margin-right: 0.35em;
+  font-size: 0.9em;
+  vertical-align: -0.05em;
+  color: currentColor;     // same navy as the link; follows the hover color
+}
+.page-home .links a[href*="linkedin.com"]::before { content: "\f472"; }
+.page-home .links a[href*="github.com"]::before { content: "\f3ed"; }
 
 // ---------- Research ----------
 .paper { margin: 0 0 2.4rem; }
