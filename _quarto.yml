@@ -12,7 +12,7 @@ project:
 
 website:
   title: "Wonjin Lee"
-  description: "Wonjin Lee is an Engineering Data Scientist at Boeing with a PhD in Economics from Washington University in St. Louis, working on macroeconomics, household finance, and entrepreneurship."
+  description: "Wonjin Lee is a Data Scientist in Enterprise AI at Boeing with a PhD in Economics from Washington University in St. Louis, working on macroeconomics, household finance, and entrepreneurship."
   site-url: "https://wleejin.github.io"
   favicon: favicon.svg
   image: images/my-profile.jpg

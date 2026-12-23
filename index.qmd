@@ -22,9 +22,9 @@ aliases:
 ::::
 
 :::: {.home-text}
-Welcome to my website! I am an Engineering Data Scientist at Boeing Commercial Airplanes. Before joining Boeing, I worked as a Decision Scientist Intern at The Walt Disney Company and an Economist Intern at Moloney Securities Asset Management. I have also taught economics at Washington University in St. Louis and Southern Illinois University Edwardsville.
+I am a Data Scientist in Enterprise AI at Boeing, where I apply causal inference, machine learning, and generative AI across the company. I also teach economics at the University of Washington Bothell School of Business. Previously, I was a Decision Scientist Intern at The Walt Disney Company and an Economist Intern at Moloney Securities.
 
-I received my PhD in Economics from Washington University in St. Louis in 2024, with a focus on quantitative macroeconomics and applied econometrics. My research interests include macroeconomics, household finance, and entrepreneurship. Currently, I study how household bankruptcy impacts U.S. entrepreneurship using causal inference and structural modeling.
+I received my PhD in Economics from Washington University in St. Louis in 2024. My research uses causal inference and structural modeling to study how personal bankruptcy shapes U.S. business dynamics.
 
 You can find my CV [here](files/wlee_cv.pdf). Please feel free to reach out!
 ::::
