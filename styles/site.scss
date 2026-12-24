@@ -1,6 +1,6 @@
 /*-- scss:defaults --*/
-// One typeface for the whole site: Source Serif 4 (to go back, put "Newsreader" first)
-$font-family-serif: "Source Serif 4", "Iowan Old Style", Charter, Georgia, serif;
+// One typeface for the whole site: Newsreader
+$font-family-serif: "Newsreader", "Iowan Old Style", Charter, Georgia, serif;
 $font-family-sans-serif: $font-family-serif;
 $font-family-base: $font-family-serif;
 $headings-font-family: $font-family-serif;
@@ -13,19 +13,15 @@ $line-height-base: 1.6;
 // Width of the text column (matches Quarto's body column)
 $column: 756px;
 
+:root { --serif: #{$font-family-serif}; }
+
 body {
-  font-family: $font-family-serif;
+  font-family: var(--serif);
   font-kerning: normal;
   font-optical-sizing: auto;
-  // Sizes every font so its lowercase letters are as tall as they were with Newsreader
-  // (Source Serif 4 shows at about 16px). Leaves all layout sizes unchanged.
-  font-size-adjust: 0.426;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
-// Icons and code keep their own sizes
-code, pre, kbd, samp,
-.bi::before, [class^="bi-"]::before, [class*=" bi-"]::before { font-size-adjust: none; }
 
 // ---------- Links ----------
 a {
@@ -45,7 +41,7 @@ summary:focus-visible {
 
 // ---------- Navbar ----------
 .navbar {
-  font-family: $font-family-serif;
+  font-family: var(--serif);
   border-bottom: none;
   box-shadow: none;
 }
@@ -151,7 +147,6 @@ main li { max-width: 30em; }
 .page-home .links a[href*="linkedin.com"]::before,
 .page-home .links a[href*="github.com"]::before {
   font-family: "bootstrap-icons";
-  font-size-adjust: none;
   display: inline-block;   // keeps the underline off the icon
   margin-right: 0.35em;
   font-size: 0.9em;
@@ -244,7 +239,7 @@ details > summary + p { margin-top: 0.9rem; padding-top: 0; }
 
 // ---------- Footer (all pages except home) ----------
 .nav-footer {
-  font-family: $font-family-serif;
+  font-family: var(--serif);
   font-size: 0.9rem;
   border-top: 1px solid var(--hairline);
   width: calc(100% - 3rem);
