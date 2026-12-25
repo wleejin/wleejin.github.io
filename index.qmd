@@ -22,7 +22,7 @@ aliases:
 ::::
 
 :::: {.home-text}
-I am a Data Scientist in Enterprise AI at Boeing, where I apply causal inference, machine learning, and generative AI to business problems. I also teach economics at the University of Washington Bothell School of Business. Previously, I was a Decision Scientist Intern at The Walt Disney Company and an Economist Intern at Moloney Securities.
+I am a Data Scientist in Enterprise AI at Boeing, where I apply causal inference, machine learning, and generative AI to business problems. I also teach economics at the University of Washington Bothell School of Business. Previously, I interned as a Decision Scientist at The Walt Disney Company and as an Economist at Moloney Securities Asset Management.
 
 I received my PhD in Economics from Washington University in St. Louis in 2024. My research uses causal inference and structural modeling to study how personal bankruptcy shapes U.S. business dynamics.
 
